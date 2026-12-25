@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><!--gp--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfólio</title>
+<style>body{font:16px system-ui;max-width:900px;margin:auto;padding:20px}#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}figure{margin:0}img{width:100%;aspect-ratio:1;object-fit:contain;image-rendering:pixelated}button{margin:0 6px 12px 0;padding:6px 12px}</style>
+<h1 id="n"></h1><p id="b"></p><nav id="f"></nav><div id="g"></div>
+<script>
+fetch('artes.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+document.body.style.background=d.bg;document.body.style.color=d.fg;
+document.title=n.textContent=d.name;b.textContent=d.bio;
+const show=c=>g.replaceChildren(...d.arts.filter(a=>!c||a.cat===c).map(a=>{const x=document.createElement('figure'),i=new Image(),t=document.createElement('figcaption');i.src=a.file;i.alt=t.textContent=a.title;x.append(i,t);return x}));
+['',...new Set(d.arts.map(a=>a.cat).filter(Boolean))].forEach(c=>{const o=document.createElement('button');o.textContent=c||'Tudo';o.onclick=()=>show(c);f.append(o)});
+show('');});
+</script>
