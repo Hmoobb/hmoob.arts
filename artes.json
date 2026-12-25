@@ -3,5 +3,11 @@
   "bio": "Orba, me chamo hmoob sou pixel artista a mais de 4 anos.",
   "bg": "#28214a",
   "fg": "#ac75ff",
-  "arts": []
+  "arts": [
+    {
+      "file": "artes/1798165135492.gif",
+      "title": "Espantalho animação",
+      "cat": "Objetos"
+    }
+  ]
 }
