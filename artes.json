@@ -4,31 +4,6 @@
   "fg": "#ac75ff",
   "els": [
     {
-      "id": "my3rmrr3co59",
-      "tipo": "texto",
-      "texto": "Orba, me chamo hmoob sou pixel artista a mais de 4 anos.",
-      "estilo": "normal",
-      "alinh": "left",
-      "larg": 4,
-      "x": 57,
-      "y": 95,
-      "w": 888,
-      "fonte": "Press Start 2P",
-      "size": 14,
-      "cor": "#9dfba3",
-      "negrito": true,
-      "italico": false,
-      "sublinhado": true,
-      "riscado": false,
-      "maiusculas": true,
-      "lista": false,
-      "esp": 9,
-      "alt": 152,
-      "opac": 100,
-      "efeito": "sombra",
-      "anim": "subir"
-    },
-    {
       "id": "my3rmrr4gs8i",
       "tipo": "imagem",
       "file": "artes/1798165135492.gif",
@@ -46,31 +21,6 @@
       "anim": ""
     },
     {
-      "id": "my3rmrr3t083",
-      "tipo": "texto",
-      "texto": "Hmoob",
-      "estilo": "titulo",
-      "alinh": "center",
-      "larg": 4,
-      "x": 100,
-      "y": 7,
-      "w": 800,
-      "fonte": "Press Start 2P",
-      "size": 38,
-      "cor": "#12f321",
-      "negrito": true,
-      "italico": false,
-      "sublinhado": false,
-      "riscado": false,
-      "maiusculas": true,
-      "lista": false,
-      "esp": 9,
-      "alt": 152,
-      "opac": 100,
-      "efeito": "neon",
-      "anim": "pulsar"
-    },
-    {
       "id": "my3wdf30p1pr",
       "tipo": "imagem",
       "titulo": "",
@@ -85,6 +35,33 @@
         "cor": "#9752ff",
         "fonte": "Press Start 2P"
       }
+    },
+    {
+      "id": "my4xsbe9ey58",
+      "tipo": "texto",
+      "texto": "Orba, me chamo Hmoob e faço pixel arte a mais de 4 anos",
+      "estilo": "normal",
+      "alinh": "center",
+      "larg": 4,
+      "x": 57,
+      "y": 92,
+      "w": 525,
+      "sublinhado": true,
+      "cor": "#a9ff7a",
+      "maiusculas": true
+    },
+    {
+      "id": "my4xt7cwc8v8",
+      "tipo": "texto",
+      "texto": "Hmoob Arts",
+      "estilo": "titulo",
+      "alinh": "center",
+      "larg": 4,
+      "x": 57,
+      "y": 8,
+      "w": 273,
+      "cor": "#75ff7e",
+      "maiusculas": true
     }
   ]
 }
