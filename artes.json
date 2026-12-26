@@ -104,7 +104,16 @@
       "x": 104,
       "y": 551,
       "w": 250,
-      "file": "artes/my4ys35s220k.gif"
+      "file": "artes/my4ys35s220k.gif",
+      "leg": {
+        "alinh": "left",
+        "cor": "#ff3d3d",
+        "negrito": true,
+        "maiusculas": true,
+        "efeito": "sombra",
+        "int": 70,
+        "anim": "teclado"
+      }
     },
     {
       "id": "my4yvahgs9yt",
