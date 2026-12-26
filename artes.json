@@ -1,13 +1,40 @@
 {
-  "name": "Hmoob",
-  "bio": "Orba, me chamo hmoob sou pixel artista a mais de 4 anos.",
+  "v": 2,
   "bg": "#28214a",
   "fg": "#ac75ff",
-  "arts": [
+  "els": [
     {
+      "id": "my3rmrr3t083",
+      "tipo": "texto",
+      "texto": "Hmoob",
+      "estilo": "titulo",
+      "alinh": "center",
+      "larg": 4,
+      "x": 100,
+      "y": 7,
+      "w": 800
+    },
+    {
+      "id": "my3rmrr3co59",
+      "tipo": "texto",
+      "texto": "Orba, me chamo hmoob sou pixel artista a mais de 4 anos.",
+      "estilo": "normal",
+      "alinh": "center",
+      "larg": 4,
+      "x": 100,
+      "y": 110,
+      "w": 800
+    },
+    {
+      "id": "my3rmrr4gs8i",
+      "tipo": "imagem",
       "file": "artes/1798165135492.gif",
-      "title": "Espantalho animação",
-      "cat": "Objetos"
+      "titulo": "Espantalho animação",
+      "cat": "",
+      "larg": 1,
+      "w": 344,
+      "x": 328,
+      "y": 155
     }
   ]
 }
