@@ -10,7 +10,8 @@
       "y": 39,
       "w": 150,
       "tipo": "forma",
-      "forma": "triangulo"
+      "forma": "triangulo",
+      "anim": "cair"
     },
     {
       "id": "my4ytzg5cahi",
@@ -18,7 +19,8 @@
       "y": 0,
       "w": 372,
       "tipo": "forma",
-      "forma": "circulo"
+      "forma": "circulo",
+      "anim": "cair"
     },
     {
       "id": "my4yt3lq5j6s",
@@ -26,7 +28,8 @@
       "y": 0,
       "w": 129,
       "tipo": "forma",
-      "forma": "quadrado"
+      "forma": "quadrado",
+      "anim": "cair"
     },
     {
       "id": "my3rmrr4gs8i",
@@ -109,7 +112,8 @@
       "y": 67,
       "w": 600,
       "tipo": "forma",
-      "forma": "linha"
+      "forma": "linha",
+      "anim": "deslocar"
     }
   ]
 }
