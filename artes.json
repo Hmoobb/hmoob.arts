@@ -39,9 +39,11 @@
       "x": 328,
       "y": 155,
       "leg": {
-        "alinh": "left"
+        "alinh": "left",
+        "cor": "#ffa305",
+        "fonte": "Press Start 2P"
       },
-      "anim": "pulsar"
+      "anim": "flutuar"
     },
     {
       "id": "my3rmrr3t083",
@@ -77,7 +79,12 @@
       "y": 556,
       "w": 250,
       "file": "artes/my3wdf30p1pr.gif",
-      "opac": 100
+      "opac": 100,
+      "leg": {
+        "alinh": "left",
+        "cor": "#9752ff",
+        "fonte": "Press Start 2P"
+      }
     }
   ]
 }
