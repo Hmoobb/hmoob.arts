@@ -36,8 +36,8 @@
       "cat": "",
       "larg": 1,
       "w": 344,
-      "x": 55,
-      "y": 167,
+      "x": 57,
+      "y": 146,
       "leg": {
         "alinh": "left",
         "cor": "#ffa305",
@@ -75,9 +75,9 @@
       "tipo": "imagem",
       "titulo": "bichinho",
       "cat": "",
-      "x": 430,
-      "y": 164,
-      "w": 250,
+      "x": 599,
+      "y": 145,
+      "w": 345,
       "file": "artes/my3wdf30p1pr.gif",
       "opac": 100,
       "leg": {
