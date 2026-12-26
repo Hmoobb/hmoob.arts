@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><!--gp--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfólio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Bricolage+Grotesque&family=Pixelify+Sans&family=Press+Start+2P&family=VT323&display=swap"><style>body{font:16px system-ui;max-width:1100px;margin:auto;padding:12px}#g{position:relative;container-type:inline-size}
-#g>*{position:absolute;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}h1,p{font-size:calc(var(--s)*.1cqw)}figcaption{font-size:calc(var(--s)*.1cqw)}ul{margin:0;padding:0;list-style-position:inside}.surgir{animation:s 1s both}.subir{animation:u .8s both}.flutuar{animation:v 3s ease-in-out infinite}.pulsar{animation:w 2s ease-in-out infinite}@keyframes s{from{opacity:0}}@keyframes u{from{translate:0 30px;opacity:0}}@keyframes v{50%{translate:0 -10px}}@keyframes w{50%{scale:1.05}}@media(prefers-reduced-motion:reduce){#g>*{animation:none!important}}img{width:100%;image-rendering:pixelated;display:block}button{margin:0 6px 12px 0;padding:6px 12px}
+#g>*{position:absolute;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}h1,p{font-size:calc(var(--s)*.1cqw)}figcaption{font-size:calc(var(--s)*.1cqw)}ul{margin:0;padding:0;list-style-position:inside}.surgir{animation:s 1s both}.subir{animation:u .8s both}.flutuar{animation:v 3s ease-in-out infinite}.pulsar{animation:w 2s ease-in-out infinite}@keyframes s{from{opacity:0}}@keyframes u{from{translate:0 30px;opacity:0}}@keyframes v{50%{translate:0 -10px}}@keyframes w{50%{scale:1.05}}@media(prefers-reduced-motion:reduce){body:not(.editor) #g *{animation:none!important}}img{width:100%;image-rendering:pixelated;display:block}button{margin:0 6px 12px 0;padding:6px 12px}
 @media(max-width:600px){#g{display:flex;flex-direction:column;gap:16px;height:auto!important;container-type:normal}#g>*{position:static;width:100%!important}h1,p,figcaption{font-size:clamp(14px,calc(var(--s)*1px),40px)}}</style>
 <nav id="f"></nav><div id="g"></div>
 <script>
@@ -21,6 +21,7 @@ if(o.anim&&!repetida)x.classList.add(o.anim);
 visto[chave]=o.anim;
 }
 function desenha(d){
+document.body.classList.toggle('editor',!!d.editor);if(d.repetir)for(const k in visto)delete visto[k];
 document.body.style.background=d.bg;document.body.style.color=d.fg;
 document.title=d.els.find(e=>e.tipo==='texto')?.texto||'Portfólio';
 const show=c=>{g.replaceChildren(...d.els.filter(e=>!c||e.tipo==='texto'||e.cat===c).map(e=>{
