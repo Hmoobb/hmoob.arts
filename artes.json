@@ -92,7 +92,7 @@
       "w": 273,
       "cor": "#75ff7e",
       "maiusculas": true,
-      "anim": "pulsar",
+      "anim": "subir",
       "quando": "cima",
       "modo": "entrando",
       "por": "caractere"
