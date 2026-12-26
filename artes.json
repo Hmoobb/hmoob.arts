@@ -1,8 +1,33 @@
 {
   "v": 2,
+  "padrao": "",
   "bg": "#4b4091",
   "fg": "#ac75ff",
   "els": [
+    {
+      "id": "my4yup1hdgzu",
+      "x": 212,
+      "y": 39,
+      "w": 150,
+      "tipo": "forma",
+      "forma": "triangulo"
+    },
+    {
+      "id": "my4ytzg5cahi",
+      "x": 628,
+      "y": 0,
+      "w": 372,
+      "tipo": "forma",
+      "forma": "circulo"
+    },
+    {
+      "id": "my4yt3lq5j6s",
+      "x": 39,
+      "y": 0,
+      "w": 129,
+      "tipo": "forma",
+      "forma": "quadrado"
+    },
     {
       "id": "my3rmrr4gs8i",
       "tipo": "imagem",
@@ -12,7 +37,7 @@
       "larg": 1,
       "w": 344,
       "x": 57,
-      "y": 146,
+      "y": 145,
       "leg": {
         "alinh": "left",
         "cor": "#ffa305",
@@ -44,11 +69,12 @@
       "alinh": "center",
       "larg": 4,
       "x": 57,
-      "y": 92,
-      "w": 525,
+      "y": 103,
+      "w": 543,
       "sublinhado": true,
       "cor": "#a9ff7a",
-      "maiusculas": true
+      "maiusculas": true,
+      "negrito": true
     },
     {
       "id": "my4xt7cwc8v8",
@@ -66,6 +92,24 @@
       "quando": "sempre",
       "modo": "entrando",
       "por": "caractere"
+    },
+    {
+      "id": "my4ys35s220k",
+      "tipo": "imagem",
+      "titulo": "cavaleirinho",
+      "cat": "",
+      "x": 104,
+      "y": 551,
+      "w": 250,
+      "file": "artes/my4ys35s220k.gif"
+    },
+    {
+      "id": "my4yvahgs9yt",
+      "x": 39,
+      "y": 67,
+      "w": 600,
+      "tipo": "forma",
+      "forma": "linha"
     }
   ]
 }
