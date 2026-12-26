@@ -4,26 +4,29 @@
   "fg": "#ac75ff",
   "els": [
     {
-      "id": "my3rmrr3t083",
-      "tipo": "texto",
-      "texto": "Hmoob",
-      "estilo": "titulo",
-      "alinh": "center",
-      "larg": 4,
-      "x": 100,
-      "y": 7,
-      "w": 800
-    },
-    {
       "id": "my3rmrr3co59",
       "tipo": "texto",
       "texto": "Orba, me chamo hmoob sou pixel artista a mais de 4 anos.",
       "estilo": "normal",
       "alinh": "center",
       "larg": 4,
-      "x": 100,
-      "y": 110,
-      "w": 800
+      "x": 57,
+      "y": 95,
+      "w": 888,
+      "fonte": "Press Start 2P",
+      "size": 14,
+      "cor": "#12f321",
+      "negrito": true,
+      "italico": false,
+      "sublinhado": false,
+      "riscado": false,
+      "maiusculas": false,
+      "lista": false,
+      "esp": 9,
+      "alt": 152,
+      "opac": 100,
+      "efeito": "",
+      "anim": ""
     },
     {
       "id": "my3rmrr4gs8i",
@@ -35,6 +38,41 @@
       "w": 344,
       "x": 328,
       "y": 155
+    },
+    {
+      "id": "my3rmrr3t083",
+      "tipo": "texto",
+      "texto": "Hmoob",
+      "estilo": "titulo",
+      "alinh": "center",
+      "larg": 4,
+      "x": 100,
+      "y": 7,
+      "w": 800,
+      "fonte": "Press Start 2P",
+      "size": 38,
+      "cor": "#12f321",
+      "negrito": true,
+      "italico": false,
+      "sublinhado": false,
+      "riscado": false,
+      "maiusculas": false,
+      "lista": false,
+      "esp": 9,
+      "alt": 152,
+      "opac": 100,
+      "efeito": "",
+      "anim": ""
+    },
+    {
+      "id": "my3wdf30p1pr",
+      "tipo": "imagem",
+      "titulo": "bichinho",
+      "cat": "",
+      "x": 375,
+      "y": 556,
+      "w": 250,
+      "file": "artes/my3wdf30p1pr.gif"
     }
   ]
 }
