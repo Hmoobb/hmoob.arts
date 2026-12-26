@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "bg": "#28214a",
+  "bg": "#402f92",
   "fg": "#ac75ff",
   "els": [
     {
@@ -72,7 +72,8 @@
       "x": 375,
       "y": 556,
       "w": 250,
-      "file": "artes/my3wdf30p1pr.gif"
+      "file": "artes/my3wdf30p1pr.gif",
+      "opac": 100
     }
   ]
 }
