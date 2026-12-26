@@ -61,7 +61,11 @@
       "y": 8,
       "w": 273,
       "cor": "#75ff7e",
-      "maiusculas": true
+      "maiusculas": true,
+      "anim": "rolar",
+      "quando": "sempre",
+      "modo": "entrando",
+      "por": "caractere"
     }
   ]
 }
