@@ -43,7 +43,7 @@
         "cor": "#ffa305",
         "fonte": "Press Start 2P"
       },
-      "anim": "flutuar"
+      "anim": ""
     },
     {
       "id": "my3rmrr3t083",
@@ -68,7 +68,7 @@
       "alt": 152,
       "opac": 100,
       "efeito": "",
-      "anim": ""
+      "anim": "pulsar"
     },
     {
       "id": "my3wdf30p1pr",
