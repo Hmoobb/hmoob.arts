@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "padrao": "pontos",
+  "padrao": "",
   "bg": "#4b4091",
   "fg": "#ac75ff",
   "els": [
@@ -46,7 +46,7 @@
         "cor": "#ffa305",
         "fonte": "Press Start 2P"
       },
-      "anim": "cair"
+      "anim": ""
     },
     {
       "id": "my3wdf30p1pr",
@@ -62,8 +62,7 @@
         "alinh": "left",
         "cor": "#9752ff",
         "fonte": "Press Start 2P"
-      },
-      "anim": "cair"
+      }
     },
     {
       "id": "my4xsbe9ey58",
@@ -92,8 +91,8 @@
       "w": 273,
       "cor": "#75ff7e",
       "maiusculas": true,
-      "anim": "subir",
-      "quando": "cima",
+      "anim": "rolar",
+      "quando": "sempre",
       "modo": "entrando",
       "por": "caractere"
     },
@@ -114,9 +113,7 @@
         "efeito": "sombra",
         "int": 70,
         "anim": "teclado"
-      },
-      "anim": "deslocar",
-      "dir": "cima"
+      }
     },
     {
       "id": "my4yvahgs9yt",
@@ -128,20 +125,19 @@
       "anim": "deslocar"
     },
     {
-      "id": "my4ziucri955",
-      "x": 150,
-      "y": 33,
-      "w": 500,
+      "id": "my4zuoiqqc0e",
+      "x": 390,
+      "y": 831,
+      "w": 220,
       "tipo": "texto",
-      "texto": "portifolious",
+      "texto": "Instagram",
       "estilo": "normal",
       "alinh": "center",
       "larg": 4,
-      "cor": "#18903c",
-      "negrito": true,
-      "riscado": true,
-      "maiusculas": true,
-      "anim": "cair"
+      "botao": true,
+      "url": "https://instagram.com/",
+      "cor": "#17140d",
+      "negrito": true
     }
   ]
 }
