@@ -92,8 +92,8 @@
       "w": 273,
       "cor": "#75ff7e",
       "maiusculas": true,
-      "anim": "rolar",
-      "quando": "sempre",
+      "anim": "pulsar",
+      "quando": "cima",
       "modo": "entrando",
       "por": "caractere"
     },
