@@ -37,7 +37,11 @@
       "larg": 1,
       "w": 344,
       "x": 328,
-      "y": 155
+      "y": 155,
+      "leg": {
+        "alinh": "left"
+      },
+      "anim": "pulsar"
     },
     {
       "id": "my3rmrr3t083",
